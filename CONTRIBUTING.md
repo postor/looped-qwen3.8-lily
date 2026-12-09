@@ -10,6 +10,6 @@ cargo test --locked --lib kernels::looped::tests
 cargo test --locked --lib qwen4exp::model::looped_tests
 ```
 
-GPU tests require suitable Apple hardware. Portable CI does not validate Metal execution. Use focused checks for small changes; do not make a regular test silently download 107 GB or load the model. For graph/state changes, explain numerical conventions, cache behavior and validation performed. Run large-model or benchmark commands intentionally.
+GPU tests require suitable Apple hardware. CI type-checks the macOS engine; it does not run GPU execution. Use focused checks for small changes; do not make a regular test silently download 107 GB or load the model. For graph/state changes, explain numerical conventions, cache behavior and validation performed. Run large-model or benchmark commands intentionally.
 
 Keep changes focused, document user-visible behavior, preserve notices and identify modified files. Engine contributions are under Apache-2.0; this does not alter third-party model asset licenses.

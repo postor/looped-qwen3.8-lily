@@ -1,18 +1,18 @@
-name: Portable checks
+name: macOS build checks
 on:
   push:
   pull_request:
 permissions:
   contents: read
 jobs:
-  portable:
-    runs-on: ubuntu-latest
+  macos:
+    runs-on: macos-latest
     steps:
       - uses: actions/checkout@v4
       - name: Install pinned Rust
         run: rustup show
-      - name: Check portable library
-        run: cargo check --locked --lib
+      - name: Check macOS engine
+        run: cargo check --locked --lib --bin lily
       - name: Check launch and download helpers
         run: |
           bash -n tools/looped/run.sh
