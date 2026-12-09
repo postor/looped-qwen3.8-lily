@@ -1,11 +1,12 @@
+# Modified by postor, 2026: metadata for the independent looped derivative.
 [package]
 name = "lily"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.92"
 license = "Apache-2.0"
-description = "A Metal LLM inference engine for Apple Silicon"
-repository = "https://github.com/fabiogreter/lily-qwen3.8-flash-next"
+description = "Looped Qwen3.8 Flash Next with optional abliteration on the Lily Metal engine"
+repository = "https://github.com/postor/looped-qwen3.8-lily"
 readme = "README.md"
 keywords = ["llm", "inference", "metal", "apple-silicon", "gpu"]
 categories = ["science"]

@@ -14,6 +14,13 @@ https://huggingface.co/sliderforthewin/Looped-Qwen3.8-Flash-Next
 Abliteration reference:
 https://huggingface.co/AikoKiss/Looped-Qwen3.8-Flash-Next-FP4-Abliterated-r2
 
+Loop recipe and adapter: Jason Titus / sliderforthewin, MIT; upstream
+credits alesha-pro for the recurrence scaffold. See third_party/.
+Projection implementation reference: lesj0610/fp4local-abliterated, Apache-2.0.
+Direction configuration: lesj0610/Qwen3.8-Flash-Next-FP4-Local-Abliterated,
+with upstream credit to windowsxp811203; model terms retained separately.
+Base q4-xl conversion: Fabio Greter; underlying model: Qwen.
+
 This product includes software developed as part of the lily project,
 licensed under the Apache License, Version 2.0 (see LICENSE).
 

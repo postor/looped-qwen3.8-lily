@@ -1,0 +1,21 @@
+name: Portable checks
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  portable:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install pinned Rust
+        run: rustup show
+      - name: Check portable library
+        run: cargo check --locked --lib
+      - name: Check launch and download helpers
+        run: |
+          bash -n tools/looped/run.sh
+          python3 -m compileall -q tools/looped
+          python3 tools/looped/download_assets.py --plan
+      # Metal/full-model checks require suitable Apple hardware.

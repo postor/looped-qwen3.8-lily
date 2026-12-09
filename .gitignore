@@ -45,3 +45,9 @@ docs/continuous-batching-draft.md
 *.routing.u32
 *.pred.u16
 *.hidden.bf16
+
+# Downloaded model assets and interrupted transfers.
+/models/
+*.safetensors
+*.safetensors.part
+*.gguf

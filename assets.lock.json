@@ -1,0 +1,680 @@
+{
+  "format": "lily-looped-assets-v1",
+  "files": [
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "LICENSE",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/LICENSE",
+      "size": 3235,
+      "git_blob_sha1": "9557a8961782792814714b7488346732c043793d"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "chat_template.jinja",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/chat_template.jinja",
+      "size": 8952,
+      "git_blob_sha1": "c0c686f9c38d70d179fb7b5f5aa7530bc913dda3"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "config.json",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/config.json",
+      "size": 6568,
+      "git_blob_sha1": "d09d3d3f65ab29125685949a3906de94ba1fa500"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "generation_config.json",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/generation_config.json",
+      "size": 202,
+      "git_blob_sha1": "023756cfadf88e5bf69eefeee3e172f38c448d64"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "merges.txt",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/merges.txt",
+      "size": 3353259,
+      "git_blob_sha1": "a494e019ca1502219fd0128658b979e5f05ae8e8"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00001-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00001-of-00055.safetensors",
+      "size": 1888295136,
+      "sha256": "005f5f48f0083ce2627d77be210b4c5c8ae10e5734576ebca9615923d8d1f1ce"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00002-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00002-of-00055.safetensors",
+      "size": 1982342560,
+      "sha256": "0c5c1254185d899e67935a0e6f6e3be338fb7556180c16f6435bc37365b3f785"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00003-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00003-of-00055.safetensors",
+      "size": 1975013104,
+      "sha256": "ce7aafd2ba610e3e25fb6f8aabb8ed12712b5f3de671b485b9c2283d12cd9236"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00004-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00004-of-00055.safetensors",
+      "size": 1975013120,
+      "sha256": "b56d723db66ee0b7a68d7e7ef02a7e2dc577f4ca70061abb89be4d9a2dc7c476"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00005-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00005-of-00055.safetensors",
+      "size": 1800012280,
+      "sha256": "c6148a7814f2aea95f00f9fe8565a0a75a710dbb66fabb016ee02c447fd46ff1"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00006-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00006-of-00055.safetensors",
+      "size": 1975013128,
+      "sha256": "6ae8ee1d0370c15f72bc2018888f4d46fbcd5508edf92bef7c8d2ccfd6f5f944"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00007-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00007-of-00055.safetensors",
+      "size": 1975013128,
+      "sha256": "3660f640682fa55dc1f5e5398fcfb7eb2e1e6cd8be7a8ce28b9a111baf4737ec"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00008-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00008-of-00055.safetensors",
+      "size": 1800012280,
+      "sha256": "94bb9addd9b407551d8c1866ede7d04cf7d7ec3b017ae94523653f8811cc5b40"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00009-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00009-of-00055.safetensors",
+      "size": 1975013128,
+      "sha256": "318dd24e7c712b351d465c04b3aae09aab97ab9668247f8f4f8ca66119505fae"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00010-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00010-of-00055.safetensors",
+      "size": 1975013128,
+      "sha256": "82dee47c5ab6fe008eed65b09ec994abb9a6028c94ceb22645a77ed5ab3f4bea"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00011-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00011-of-00055.safetensors",
+      "size": 1800012280,
+      "sha256": "b1f753a4b85e5e3179dcfc914bc08168659d7271c457cefc8bcc929ba8222489"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00012-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00012-of-00055.safetensors",
+      "size": 1975013128,
+      "sha256": "5d386fd29400209ac5b2b8ff6eb393d41868c6b60697802bcf48a9d0115f4336"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00013-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00013-of-00055.safetensors",
+      "size": 1975013128,
+      "sha256": "4203307889657aa3b51a93f049d97533753efc656a575678e22acd01ca5a1654"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00014-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00014-of-00055.safetensors",
+      "size": 1800012280,
+      "sha256": "e20d3d2d66187cacf6466f02f666703c5e31eb77a574157f71bf27e9f0ba841d"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00015-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00015-of-00055.safetensors",
+      "size": 1975013128,
+      "sha256": "cf91b336ec8cb416cf9da0fa1f0c36762658523556ca2510adfaa2b0ea146f3d"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00016-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00016-of-00055.safetensors",
+      "size": 1975013144,
+      "sha256": "082d77ae0af0d62f784088ffdc5b1deb4d982f908a88832cf55c76913365da20"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00017-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00017-of-00055.safetensors",
+      "size": 1800012304,
+      "sha256": "8c9673d9c92bc4ecd6acf8bd8f96bc505c3abfc07d016de280390a240b35f8b2"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00018-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00018-of-00055.safetensors",
+      "size": 1975013152,
+      "sha256": "dddcc6903ac1250cffbea849e3c020d05d40d5623b227111ef87e6b4b64fdcbb"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00019-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00019-of-00055.safetensors",
+      "size": 1793626728,
+      "sha256": "be6f7088a7fe4e7b0c38f4f20b4fbef9097d24860ad7a94b51c5090c2f2f7660"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00020-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00020-of-00055.safetensors",
+      "size": 1908115688,
+      "sha256": "a86db9f3aa612b26f7e31d24c44d7a758aecf044f689b9ea588957d8d82eaa09"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00021-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00021-of-00055.safetensors",
+      "size": 1998926272,
+      "sha256": "0092c9c276571758bd7b91f72a0460aa77d318ff57d520719e0362a398b9b51f"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00022-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00022-of-00055.safetensors",
+      "size": 1997601696,
+      "sha256": "1c62c4c41304dc60aff9036dca7a84746dfcde0124fa6aa13783db11735ae81b"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00023-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00023-of-00055.safetensors",
+      "size": 1908159608,
+      "sha256": "55e384706435b588ff342bfe009927d6352a2f3b0a54bf9664ec6008cc677cbf"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00024-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00024-of-00055.safetensors",
+      "size": 1998599120,
+      "sha256": "63fe4894b6cd1089119079acd7207ea7c35832f974f46b4103a3d948dd443178"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00025-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00025-of-00055.safetensors",
+      "size": 1994467536,
+      "sha256": "b22997288f2795d486b5225a27527ca062e3ad7d54594410f97dcadc333af2c2"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00026-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00026-of-00055.safetensors",
+      "size": 1908115688,
+      "sha256": "fa16151644c67e39c2657b59a74fa9b8d13dd8443e48741775bd17c6c5e05344"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00027-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00027-of-00055.safetensors",
+      "size": 1998926256,
+      "sha256": "caf799bebe257990527de56cf675a25795ab6efbab151ee0ab9fe3a07c9ae904"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00028-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00028-of-00055.safetensors",
+      "size": 1940778832,
+      "sha256": "e33c259b3673ea1b62dffef7645027a2cc721abfb8a5d07fee802d7d49de7979"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00029-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00029-of-00055.safetensors",
+      "size": 1940779072,
+      "sha256": "19db7cb208186cf54ffc393ded89d634e9fc0314dffe76330dbe78d7abedefec"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00030-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00030-of-00055.safetensors",
+      "size": 1962849352,
+      "sha256": "e0ad952ca6d2cccd682f0f1a79660be1dd580fa06a83c619b8913d526cf7ec0c"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00031-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00031-of-00055.safetensors",
+      "size": 1995444424,
+      "sha256": "5b569e37a0d5042d3cf495c7502f55bc677c5703c12844fe0aa6713ade0a42ef"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00032-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00032-of-00055.safetensors",
+      "size": 1940782176,
+      "sha256": "c09ad9c7142719d50fecf971938c11e4267e5aab6ca54e57085ff7278667c0e3"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00033-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00033-of-00055.safetensors",
+      "size": 1963300320,
+      "sha256": "507212913a055c099f8e9b70f2d803c3ea7bccde2ad664dd5da00ba2a82867ca"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00034-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00034-of-00055.safetensors",
+      "size": 1996366392,
+      "sha256": "71a53cf9ffca0d21b592457eac50c77b214b33bba253a4520a72e13cae73d97b"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00035-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00035-of-00055.safetensors",
+      "size": 1940823032,
+      "sha256": "e1d784fed653347daec23a0c24875268f7831b90d7c4709aa7067958c37e3c79"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00036-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00036-of-00055.safetensors",
+      "size": 1998425656,
+      "sha256": "cd4d54c38d3bb873fb3dd346ea66c3402a63c22554a7621ac086e146ecb7c8ad"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00037-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00037-of-00055.safetensors",
+      "size": 1925832240,
+      "sha256": "4537b6f14e0adbebd0415ed21e5d5211083090dd8b1419829308b8683a2673ff"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00038-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00038-of-00055.safetensors",
+      "size": 1998926360,
+      "sha256": "855c81e0282917ad1e75c04a3bf65151d781ec8b774cea3e0cbfcd880e1535a3"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00039-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00039-of-00055.safetensors",
+      "size": 1999343056,
+      "sha256": "40dfd23fd356fca6e6dfd9f14ea8cdc2ad2a0c285d072a91b06a848919fc7268"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00040-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00040-of-00055.safetensors",
+      "size": 1908115760,
+      "sha256": "32d540cf88edeb63f7d879a69f5b9cb33001c58f864e0381f64fea85ca1ed080"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00041-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00041-of-00055.safetensors",
+      "size": 1995444720,
+      "sha256": "36cba163f30fee8818896130bb6b9004256a4ea07fafe00d99c6e2485dbe4643"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00042-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00042-of-00055.safetensors",
+      "size": 1994119864,
+      "sha256": "ec078b33f0a07aa6f3e18c27c652efe7bf33c7314c5b63a4ff02e93ba67478ca"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00043-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00043-of-00055.safetensors",
+      "size": 1908116144,
+      "sha256": "e8b0284f809d578865d2e0550743d4ff4f795bfe15a1ba1eb691f7db75298998"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00044-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00044-of-00055.safetensors",
+      "size": 1995444928,
+      "sha256": "8fba3a167b942228b58b72cbbcadd6bc5d2b4afa8f1e63220460951a71b1e038"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00045-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00045-of-00055.safetensors",
+      "size": 1994119840,
+      "sha256": "42cdc0e11422dad18dbaa97c324a4a5ecfc8a2fd9ad4cce0f4ea8a545fc35a65"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00046-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00046-of-00055.safetensors",
+      "size": 1968797200,
+      "sha256": "a43e1ab91ede5e9d3a21aee7df0f31906940b108b1597a68132cc291d855aff6"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00047-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00047-of-00055.safetensors",
+      "size": 1908115688,
+      "sha256": "dafb996996514ef656856d0ad05a79cebb1fc9f7a2a44484e4347355be7432e3"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00048-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00048-of-00055.safetensors",
+      "size": 1998579136,
+      "sha256": "616173a06f11a16710b47ee21d7246a7dd7f6226eb075d1333fa8d255b697b3f"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00049-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00049-of-00055.safetensors",
+      "size": 1990990736,
+      "sha256": "187d32597c182c389e9de8bcc0570d2f3fa820b7849ce5c601f2c41b440f8733"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00050-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00050-of-00055.safetensors",
+      "size": 1908136272,
+      "sha256": "a432a465a258dd62c983a65d43a5b847fa5f62064a84a2b8d9163dae1e46d318"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00051-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00051-of-00055.safetensors",
+      "size": 1976193200,
+      "sha256": "6dfb5ea2eaae2222e66640f5e35e2b6d99a64c2bd44c3e6d45b1177f2a220582"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00052-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00052-of-00055.safetensors",
+      "size": 1880355696,
+      "sha256": "79e3536d5dd1ec92a486434bc74453a46d24a283effdef655344d7a0eaab97aa"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00053-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00053-of-00055.safetensors",
+      "size": 1995444336,
+      "sha256": "a5d982287845f1e2af87b4b26a098efb0d5c6143f44632c366f7a7285d3f942d"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00054-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00054-of-00055.safetensors",
+      "size": 1940779048,
+      "sha256": "0a95ed56b6cb8e0057c7a771ddfdcdebb1e32a43a04e2101c1797ed4e5bccf55"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model-00055-of-00055.safetensors",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model-00055-of-00055.safetensors",
+      "size": 1836369584,
+      "sha256": "4b38aea9f20b3abc148908c61c857ed33f466e8ee99027f557770d1e253c4670"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "model.safetensors.index.json",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/model.safetensors.index.json",
+      "size": 411920,
+      "git_blob_sha1": "4b5189322488de8a26784227c65203bf8b8307da"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "tokenizer.json",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/tokenizer.json",
+      "size": 12809320,
+      "sha256": "0997f410c57a1f4e53b09e4be8f4a172d90edd9564368fb0847030937229b9f3"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "tokenizer_config.json",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/tokenizer_config.json",
+      "size": 17928,
+      "git_blob_sha1": "5de744b3fca2129d7186979ae47c06be33903243"
+    },
+    {
+      "component": "base",
+      "repo_id": "fabiogreter/Qwen3.8-Flash-Next-lily-q4-xl",
+      "revision": "0f94842e3682b49acace4daeb4cf2e65a6f94f83",
+      "source_path": "vocab.json",
+      "path": "Qwen3.8-Flash-Next-lily-q4-xl/vocab.json",
+      "size": 6722759,
+      "git_blob_sha1": "0aa0ce0658d60ac4a5d609f4eadb0e8e43514176"
+    },
+    {
+      "component": "companion",
+      "repo_id": "postor/Looped-Qwen3.8-Flash-Next-Lily-Adapters",
+      "revision": "c626f55c733a8c1af8058d3964dcea32b2319648",
+      "source_path": "LICENSE.md",
+      "path": "looped-adapter/LICENSE.md",
+      "size": 1287,
+      "sha256": "35c95ca4daf2eb5927d8f53858d3c08fbe78e65f2f3d9bd40173ab00820d8ff6"
+    },
+    {
+      "component": "companion",
+      "repo_id": "postor/Looped-Qwen3.8-Flash-Next-Lily-Adapters",
+      "revision": "c626f55c733a8c1af8058d3964dcea32b2319648",
+      "source_path": "README.md",
+      "path": "looped-adapter/README.md",
+      "size": 5276,
+      "sha256": "ea2e1c2c77fe974ba192f7fac70925b34ee6bce4d6d857937806dfbebaf214c3"
+    },
+    {
+      "component": "companion",
+      "repo_id": "postor/Looped-Qwen3.8-Flash-Next-Lily-Adapters",
+      "revision": "c626f55c733a8c1af8058d3964dcea32b2319648",
+      "source_path": "SHA256SUMS",
+      "path": "looped-adapter/SHA256SUMS",
+      "size": 890,
+      "sha256": "1db20bfe24743b7ac4729b39beabccc6054d7430d922ca800a5feeb13ede1f17"
+    },
+    {
+      "component": "companion",
+      "repo_id": "postor/Looped-Qwen3.8-Flash-Next-Lily-Adapters",
+      "revision": "c626f55c733a8c1af8058d3964dcea32b2319648",
+      "source_path": "abliteration_config.json",
+      "path": "looped-adapter/abliteration_config.json",
+      "size": 148181,
+      "sha256": "c2a16897f799ae2da4dc47d5f236beed2ba9a59fce0a2a9f571f02033c126a2e"
+    },
+    {
+      "component": "companion",
+      "repo_id": "postor/Looped-Qwen3.8-Flash-Next-Lily-Adapters",
+      "revision": "c626f55c733a8c1af8058d3964dcea32b2319648",
+      "source_path": "adapter_config.json",
+      "path": "looped-adapter/adapter_config.json",
+      "size": 920,
+      "sha256": "b456965c35dcf15d9330eb2aafbd81dbe297bd7e0803e3c0b5e1231e9c89282e"
+    },
+    {
+      "component": "companion",
+      "repo_id": "postor/Looped-Qwen3.8-Flash-Next-Lily-Adapters",
+      "revision": "c626f55c733a8c1af8058d3964dcea32b2319648",
+      "source_path": "licenses/Apache-2.0.txt",
+      "path": "looped-adapter/licenses/Apache-2.0.txt",
+      "size": 11350,
+      "sha256": "b9e2b50a48a09fb39dafa71ab1a11a6e87389addda17faa99d55f5f74a0001ac"
+    },
+    {
+      "component": "companion",
+      "repo_id": "postor/Looped-Qwen3.8-Flash-Next-Lily-Adapters",
+      "revision": "c626f55c733a8c1af8058d3964dcea32b2319648",
+      "source_path": "licenses/NVIDIA-Open-Model-Agreement.txt",
+      "path": "looped-adapter/licenses/NVIDIA-Open-Model-Agreement.txt",
+      "size": 7844,
+      "sha256": "e742b13f9be9a6721b1a0bef0c8a90248cf7dc1f1f2de4844b6e86802c503d36"
+    },
+    {
+      "component": "companion",
+      "repo_id": "postor/Looped-Qwen3.8-Flash-Next-Lily-Adapters",
+      "revision": "c626f55c733a8c1af8058d3964dcea32b2319648",
+      "source_path": "licenses/Qwen-Community-1.0.txt",
+      "path": "looped-adapter/licenses/Qwen-Community-1.0.txt",
+      "size": 3235,
+      "sha256": "a0dc422560841fd68e06d974907f8b4c709bca44a67daad2b528437bdf676c08"
+    },
+    {
+      "component": "companion",
+      "repo_id": "postor/Looped-Qwen3.8-Flash-Next-Lily-Adapters",
+      "revision": "c626f55c733a8c1af8058d3964dcea32b2319648",
+      "source_path": "licenses/loopedqwen-next-MIT.txt",
+      "path": "looped-adapter/licenses/loopedqwen-next-MIT.txt",
+      "size": 1068,
+      "sha256": "653d377231bdc53f35d0e8a5b38047a45e31c7a580f566576483bc3b0cf96070"
+    },
+    {
+      "component": "companion",
+      "repo_id": "postor/Looped-Qwen3.8-Flash-Next-Lily-Adapters",
+      "revision": "c626f55c733a8c1af8058d3964dcea32b2319648",
+      "source_path": "model.safetensors",
+      "path": "looped-adapter/model.safetensors",
+      "size": 280990760,
+      "sha256": "43d88b48fac6721978301cb424fdf7fffc5617653df03fd211b2a4fa467aca81"
+    },
+    {
+      "component": "companion",
+      "repo_id": "postor/Looped-Qwen3.8-Flash-Next-Lily-Adapters",
+      "revision": "c626f55c733a8c1af8058d3964dcea32b2319648",
+      "source_path": "provenance.json",
+      "path": "looped-adapter/provenance.json",
+      "size": 1592,
+      "sha256": "0732fd5635758e11a57a8e67727d7c99717486e725a9494b4b2c3e0981865626"
+    }
+  ]
+}
